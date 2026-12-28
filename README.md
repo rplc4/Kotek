@@ -14,5 +14,7 @@ The app doesn't collect any data. I don't have the resources to spy on you.
 
 ## Download
 
-[Download Kotek for Android](https://github.com/rplc4/Kotek/releases/latest)
+[Download Kotek for Android](https://github.com/rplc4/Kotek/releases)
+
+Android 8.0 or later.
 
