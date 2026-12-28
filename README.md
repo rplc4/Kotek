@@ -12,9 +12,19 @@ But underneath it all, there's still an open file format. What does that mean? Y
 
 The app doesn't collect any data. I don't have the resources to spy on you.
 
-## Download
+**Download:** [GitHub](https://github.com/rplc4/Kotek/releases) / [Telegram](https://t.me/kotekApp)
 
-[Download Kotek for Android](https://github.com/rplc4/Kotek/releases)
+**Support me:** [Boosty](https://boosty.to/brawlview/donate)
+
+**Threats, complaints, suggestions:** [Telegram](https://t.me/exe31)
 
 Android 8.0 or later.
 
+## Screenshots
+
+<p align="center">
+  <img src="02-files.png" width="24%" alt="File browser">
+  <img src="03-table-editor.png" width="24%" alt="Table editor">
+  <img src="04-formula.png" width="24%" alt="Math formulas">
+  <img src="07-search.png" width="24%" alt="Search">
+</p>
